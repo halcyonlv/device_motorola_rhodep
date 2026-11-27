@@ -21,6 +21,7 @@ PRODUCT_SHIPPING_API_LEVEL := 31
 $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 
 # Inherit from motorola sm6375-common
+KERNEL_PREBUILT_PATH := device/motorola/rhodep-kernel/6.1
 $(call inherit-product, device/motorola/sm6375-common/common.mk)
 
 # Overlays
