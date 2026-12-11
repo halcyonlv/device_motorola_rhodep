@@ -24,6 +24,10 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 KERNEL_PREBUILT_PATH := device/motorola/rhodep-kernel/6.1
 $(call inherit-product, device/motorola/sm6375-common/common.mk)
 
+# Wi-Fi board data
+PRODUCT_PACKAGES += \
+    firmware_bdwlan_rhodep_symlink
+
 # Overlays
 PRODUCT_PACKAGES += \
     ApertureResDevice \
